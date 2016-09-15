@@ -24,7 +24,9 @@ We will use open data API provided by [data.gov.in](https://data.gov.in/) to fet
 ##Prerequisites
 + Install Git on your system. Need help? [Check this](https://help.github.com/articles/set-up-git/).
 + Clone the project repository in your current directory by running below command:
+
   `git clone https://github.com/kaashan/LearnAngularJSByExample.git`
+
 + Change your current directory to **LearnAngularJSByExample** (just do `cd LearnAngularJSByExample`)
 + Switch to branch **dev/Sep16** by running `git checkout dev/Sep16`
 

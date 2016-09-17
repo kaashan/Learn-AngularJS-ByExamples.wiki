@@ -1,3 +1,9 @@
+Before we begin, make sure to start from level 1. We will use the term **depth-x** to signify levels.
+
+Move to Depth-1 by running below command:
+
+`git checkout depth1`
+
 Take a sneak peak in **index.html**, **js/app.js** and **js/controller.js**
 
 We start by specifying `data-ng-app=bloodBankApp` in `index.html` file. This directive tells the AngularJS parser to load the `bloodBankApp` module and attach it to our page. Where is this module defined by-the way? Questions later, continue reading please. :wink: 

@@ -1,10 +1,12 @@
 Move to Level-2 by running below command:
+
 `git checkout depth2`
 
 **Controllers**
-So when the main page(index.html) loads, it shows two drop-downs to user to select state and city and a button to perform the search. The state drop-down is populated with values that were fetched in `run` block of application module **bloodBankApp**. Notice, that the city drop-down and the `Locate banks` button are disabled.
 
-It makes sense to select state first and then load the city drop-down with list of cities in the state selected. Also, once user selects a state the button should be enabled to locate blood banks at state level. So how do we achieve this dynamic behavior. Enter the controllers.
+When the main page(index.html) loads, it shows two drop-downs to select state and city and a button to perform the search. The state drop-down is populated with values that were fetched in `run` block of application module **bloodBankApp**. Notice, that the city drop-down and the `Locate banks` button are disabled.
+
+It makes sense to select state first and then load the city drop-down with list of cities available for the state selected. Also, once user selects a state, the button should be enabled to locate blood banks at state level. So, how do we achieve this dynamic behavior? Enter the controllers.
 
 Controllers are where we define behavior by defining functions and values. Notice that in `index.html` we have 
 ```html

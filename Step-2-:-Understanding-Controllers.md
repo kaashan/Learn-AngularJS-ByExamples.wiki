@@ -1,4 +1,4 @@
-Move to Level-2 by running below command:
+Move to Depth-2 by running below command:
 
 `git checkout depth2`
 

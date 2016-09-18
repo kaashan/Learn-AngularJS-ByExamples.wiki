@@ -13,13 +13,14 @@ It's time to move to next level now. Move to Depth-3 by running below command:
 
 `git checkout depth3`
 
-Notice that we have a new file named `services.js` inside our **js** folder and this file is now included in our **index.html** using below code:
+Notice that we have a new file named `services.js` inside our **js** folder but this file is not included in our **index.html**. Include `services.js` using below code:
 
 ```html
+<!-- paste this line in index.html-->
 <script type="text/javascript" src="js/services.js"></script>
 ```
 
-Open this file and examine the code. We are creating a new module, **appServices**, to store all the services that our application would require. We start with
+Open `services.js` file and examine the code. We are creating a new module, **appServices**, to store all the services that our application would require. We start with
 defining services in our **appServices** module using the `service` method of `Module API`. Our first service, and we need only one for now, is called **JSONService**. In this service, we define two methods:
 
 + **getJSONFile** : takes the file name as a parameter and makes an AJAX call to fetch the file matching that name.

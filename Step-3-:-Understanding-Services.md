@@ -1,3 +1,5 @@
+## Why create services?
+
 Notice the code inside `run` block of **app.js** and `getCities()` method of **controllers.js**. They are almost alike.
 Both the methods make an ajax call to fetch JSON data and populate that data in a drop-down.
 

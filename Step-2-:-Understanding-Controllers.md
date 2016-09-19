@@ -2,7 +2,7 @@ Move to Depth-2 by running below command:
 
 `git checkout depth2`
 
-**Controllers**
+##Controllers
 
 When the main page(index.html) loads, it shows two drop-downs to select state and city and a button to perform the search. The state drop-down is populated with values that were fetched in `run` block of application module **bloodBankApp**. Notice, that the city drop-down and the `Locate banks` button are disabled.
 

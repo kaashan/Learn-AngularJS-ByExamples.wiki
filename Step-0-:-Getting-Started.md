@@ -1,13 +1,13 @@
-#About the application
+# About the application
 
 We will build an application that lists blood banks based on states and cities provided as inputs. We start with a fairly simple UI that allows user to pick state/cities from drop-downs and lists the search results in a tabular format.
 Knowledge on basic concepts of AngularJS is required before you proceed with the application development.
 
-##Handle the look and feel
+## Handle the look and feel
 
 We will use Bootstrap CSS for content presentation. Bootstraps out-of-box classes are quick to use and works cross-platform.
 
-##Project structure
+## Project structure
 
 We start by creating the basic folders to hold the required components:
 
@@ -18,11 +18,11 @@ We start by creating the basic folders to hold the required components:
 + views - stores template files for views
 + index.html - holds the main template for our app
 
-##APIs used
+## APIs used
 
 We will use open data API provided by [data.gov.in](https://data.gov.in/) to fetch query results
 
-##Prerequisites
+## Prerequisites
 + You know the basics of AngularJS like scopes, modules, bindings, controllers etc.
 
   You can go-through [W3Schools Angular tutorial](http://www.w3schools.com/angular/default.asp) to learn the basics.
